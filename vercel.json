@@ -23,6 +23,30 @@
       "destination": "/fleet-washing.html"
     },
     {
+      "source": "/truck-wash-surrey",
+      "destination": "/truck-wash-surrey.html"
+    },
+    {
+      "source": "/truck-wash-delta",
+      "destination": "/truck-wash-delta.html"
+    },
+    {
+      "source": "/truck-wash-langley",
+      "destination": "/truck-wash-langley.html"
+    },
+    {
+      "source": "/truck-wash-abbotsford",
+      "destination": "/truck-wash-abbotsford.html"
+    },
+    {
+      "source": "/truck-wash-burnaby",
+      "destination": "/truck-wash-burnaby.html"
+    },
+    {
+      "source": "/truck-wash-richmond",
+      "destination": "/truck-wash-richmond.html"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html"
     }
