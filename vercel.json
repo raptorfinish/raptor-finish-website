@@ -19,6 +19,10 @@
       "destination": "/contact.html"
     },
     {
+      "source": "/fleet-washing",
+      "destination": "/fleet-washing.html"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html"
     }
